@@ -1,0 +1,11 @@
+git config --global user.name Merch1k
+git config --global user.email
+git config --global core.editor "code --wait"
+git config --global color.ui true
+git config --list
+git init
+git status
+git add *
+git add txt
+git commit -m
+git log
